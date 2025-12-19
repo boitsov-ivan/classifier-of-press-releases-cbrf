@@ -1,0 +1,9 @@
+train_data_path: ../../data/classifier_of_press_releases_cbrf_train.csv
+test_data_path: ../../data/classifier_of_press_releases_cbrf_train.csv
+data_path: ../../data
+vocab_path: ../../data/vocab_data/vocab.json
+x_label: preprocessed_sentences
+x_init_label: text
+y_label: target
+max_pad_len: 4096
+unk_token: <unk>

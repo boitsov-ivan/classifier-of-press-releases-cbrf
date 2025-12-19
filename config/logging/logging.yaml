@@ -1,0 +1,4 @@
+label: wandb
+project: classifier_of_press_releases_cbrf
+name: cbrf_rate_clf_exp
+save_dir: "."
